@@ -1360,3 +1360,19 @@
     "mentors": []
   }
 ]
+
+{
+  "owner": "MistryVishwa",
+  "repo": "BuildVerse",
+  "projectName": "BuildVerse",
+  "description": "BuildVerse is an open-source platform that enables developers to showcase, discover, and collaborate on projects through a streamlined submission system, advanced search, GitHub integration, and a community-driven project gallery.",
+  "techStack": [
+    "React",
+    "Next.js",
+    "JavaScript",
+    "CSS Framer Motion",
+    "GitHub API"
+  ],
+  "adminName": "Vishwa Mistry",
+  "linkedIn": "https://www.linkedin.com/in/vishwa-mistry"
+}
